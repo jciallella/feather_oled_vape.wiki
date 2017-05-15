@@ -2,12 +2,11 @@ Battery Voltage Divider
 
 "BAT" Pin --> 100K Resistor (LL) --> 100K Resistor (RL) / "A1" Pin / 100K Resistor (LL) --> 100K Resistor (RL) --> Ground
 
-Power button pressed, sequin lights up.	second function -blinks if too hot
 
 battery is 4.5Wh
 
 
-Sepearte wire for passthrough?
+Separate wire for pass-through?
 
 Versions
 Slim-Mod
