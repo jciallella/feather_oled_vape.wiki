@@ -9,9 +9,6 @@ battery is 4.5Wh
 
 Sepearte wire for passthrough?
 
-Battery Monitor:
-- TMP36 Temp Sensor
-
 Versions
 Slim-Mod
 Screen-Mod
