@@ -6,15 +6,16 @@ Shows Internal Temperature on Right
 
 A Button: LED Color Set
 1: Red
-2: Blue
-3: Green
+2: Deep Blue
+3: Teal Blue
 4: Orange
 5: Purple
-6: Swirl
+6: Green
+7: Swirl
 
 B Button: Bright
 1: Low
 2: Med
 3: High
 4: Max
-5: 
+5: Off
