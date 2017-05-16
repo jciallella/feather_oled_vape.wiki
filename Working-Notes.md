@@ -1,21 +1,7 @@
-Need to assign colors to eeprom or something to pass along to fire command and also save on restart.
-Setup reset/enable controller.
-
-
-Battery Voltage Divider
-
-"BAT" Pin --> 100K Resistor (LL) --> 100K Resistor (RL) / "A1" Pin / 100K Resistor (LL) --> 100K Resistor (RL) --> Ground
-
-
-battery is 4.5Wh
+Need to translate eeprom byte into the correct fire color & start there on second menu as well.
 
 
 Separate wire for pass-through?
-
-Versions
-Slim-Mod
-Screen-Mod
-Light-Mod
 
 
 
