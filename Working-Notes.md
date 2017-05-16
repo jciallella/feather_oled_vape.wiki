@@ -1,3 +1,7 @@
+Need to assign colors to eeprom or something to pass along to fire command and also save on restart.
+Setup reset/enable controller.
+
+
 Battery Voltage Divider
 
 "BAT" Pin --> 100K Resistor (LL) --> 100K Resistor (RL) / "A1" Pin / 100K Resistor (LL) --> 100K Resistor (RL) --> Ground
