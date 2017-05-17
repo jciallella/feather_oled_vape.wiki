@@ -1,4 +1,6 @@
-Need to translate eeprom byte into the correct fire color & start there on second menu as well.
+When screen off and fire button used, errors occur. Check into this.
+
+Need to translate eeprom byte into the correct fire color & start there on second menu as well. Got color now I need to figure out addresses
 
 
 Separate wire for pass-through?
