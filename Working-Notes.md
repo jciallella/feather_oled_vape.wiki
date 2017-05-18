@@ -1,6 +1,6 @@
-Vibration Switch:   Skinny leg: G-    Thick leg: PIN#
- --> Needs to be connected to pin #2 for interrupt (wake).  Starting with pin A0, but maybe attach the two? 
+Piezo --> Needs to be connected to pin #2 for interrupt (wake).  Starting with pin A0, but maybe attach the two? 
 
+Instead of 3rd menu being on screen press, it could emerge if C is pressed
 
 When screen off and fire button used, errors occur. Check into this.
 
