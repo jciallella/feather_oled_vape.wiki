@@ -1,4 +1,5 @@
 Piezo --> Needs to be connected to pin #2 for interrupt (wake).  Starting with pin A0, but maybe attach the two? 
+Second wire to piezeo from another pin (output) if ground isn't shorted to make sound?
 
 Instead of 3rd menu being on screen press, it could emerge if C is pressed
 
