@@ -1,3 +1,7 @@
+Vibration Switch:   Skinny leg: G-    Thick leg: PIN#
+ --> Needs to be connected to pin #2 for interrupt (wake).  Starting with pin A0, but maybe attach the two? 
+
+
 When screen off and fire button used, errors occur. Check into this.
 
 Need to translate eeprom byte into the correct fire color & start there on second menu as well. Got color now I need to figure out addresses
