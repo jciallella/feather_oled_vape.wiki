@@ -1,6 +1,9 @@
-create a "last" state for display inversion to save from bouncing in and out when changing screens
+- Not waking properly sometimes.
 
-- Wake screen not working
+glcdfont.c (file to hack to make a proper degree symbol)
+Possibly include the upgraded font package.
+
+- Screen sleep does not turn off 
 
 Piezo --> Needs to be connected to pin #2 for interrupt (wake).  Starting with pin A0, but maybe attach the two? 
 Second wire to piezeo from another pin (output) if ground isn't shorted to make sound?
